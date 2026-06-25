@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BelajarCoding - Bayu Ananda Putra</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+<!-- NAVBAR -->
+<nav class="navbar-custom">
+  <div style="max-width:900px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:0 20px;flex-wrap:wrap;gap:10px;">
+    <a class="navbar-brand" href="#">💻 Belajar<b>Coding</b></a>
+    <div style="display:flex;gap:4px;flex-wrap:wrap;">
+      <a class="nav-link-custom active" href="#">Beranda</a>
+      <a class="nav-link-custom" href="#">About</a>
+      <a class="nav-link-custom" href="#">Projek</a>
+      <a class="nav-link-custom" href="#" onclick="openModal()">
+        <i class="ti ti-user" style="font-size:14px;vertical-align:-2px;"></i> Profil
+      </a>
+    </div>
+  </div>
+</nav>
+ 
+<!-- HERO -->
+<div class="hero" style="position:relative;">
+  <div class="floating-dots" id="dots"></div>
+  <div class="badge-pill">
+    Kumpulan Teknologi Web Terkini
+  </div>
+  <h1>Hii, Saya <i>Bayu</i></h1>
+  <p>Ini adalah kumpulan bahasa pemrograman dan markup yang digunakan untuk membangun dan mengembangkan sebuah website modern.</p>
+  <div class="hero-image">
+                <img src="https://i.pinimg.com/736x/ee/4c/d3/ee4cd35eac321b1e1d811ad00ba349af.jpg" alt="Foto Profil">
+            </div>
+            <br><br>
+  <div class="hero-btns">
+    <button class="btn-primary-custom" onclick="document.querySelector('.cards-grid').scrollIntoView({behavior:'smooth'})">
+      <i class="ti ti-code"></i> Mulai Belajar
+    </button>
+    <button class="btn-outline-custom" onclick="openModal()">
+      <i class="ti ti-user-circle"></i> Data Diri Saya
+    </button>
+  </div>
+</div>
+ 
+<!-- STATS -->
+<div class="stats-row" style="max-width:900px;margin:0 auto;">
+  <div class="stat-card">
+    <div class="num">4+</div>
+    <div class="lbl">Bahasa Dipelajari</div>
+  </div>
+  <div class="stat-card">
+    <div class="num">∞</div>
+    <div class="lbl">Semangat Belajar</div>
+  </div>
+  <div class="stat-card">
+    <div class="num">X-RPL</div>
+    <div class="lbl">Kelas</div>
+  </div>
+</div>
+ 
+<!-- QUOTE -->
+<div style="max-width:900px;margin:40px auto 0;">
+  <div class="quote-section">
+    <div class="quote-icon">"</div>
+    <div class="quote-text">Setiap error adalah guru terbaik yang mengajarkan kita untuk menjadi teliti.</div>
+    <div class="quote-author">— Unknown Developer</div>
+  </div>
+</div>
+ 
+<!-- KARTU BAHASA -->
+<div style="max-width:900px;margin:0 auto;">
+  <div class="section-title" style="margin-top:50px;">
+    <h2>Teknologi yang Dipelajari</h2>
+    <p>Dasar-dasar pembangunan website modern</p>
+  </div>
+ 
+  <div class="cards-grid">
+    <div class="lang-card html">
+      <div class="lang-icon icon-html">&#60;/&#62;</div>
+      <h3>HTML</h3>
+      <p>Bahasa standar untuk membuat struktur dan konten halaman web. Fondasi dari semua website.</p>
+      <span class="lang-badge badge-html">Markup Language</span>
+    </div>
+    <div class="lang-card css">
+      <div class="lang-icon icon-css" style="font-size:22px;">#css</div>
+      <h3>CSS</h3>
+      <p>Bahasa untuk mendesain dan mempercantik tampilan elemen HTML di website agar lebih menarik.</p>
+      <span class="lang-badge badge-css">Styling Language</span>
+    </div>
+    <div class="lang-card js">
+      <div class="lang-icon icon-js" style="font-size:22px;">JS</div>
+      <h3>JavaScript</h3>
+      <p>Bahasa pemrograman web untuk menciptakan elemen interaktif, animasi, dan fungsi dinamis.</p>
+      <span class="lang-badge badge-js">Programming</span>
+    </div>
+    <div class="lang-card php">
+      <div class="lang-icon icon-php" style="font-size:22px;">PHP</div>
+      <h3>PHP</h3>
+      <p>Bahasa skrip server-side open-source yang digunakan untuk pengembangan aplikasi web dinamis.</p>
+      <span class="lang-badge badge-php">Backend</span>
+    </div>
+  </div>
+ 
+  <!-- SKILL BARS -->
+  <div class="section-title">
+    <h2>Progress Belajar</h2>
+    <p>Estimasi penguasaan tiap teknologi</p>
+  </div>
+ 
+  <div class="skills-bar-section">
+    <div class="skill-bar-wrap">
+      <div class="skill-bar-label"><span>HTML</span><span>85%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill fill-html" data-width="85"></div></div>
+    </div>
+    <div class="skill-bar-wrap">
+      <div class="skill-bar-label"><span>CSS</span><span>70%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill fill-css" data-width="70"></div></div>
+    </div>
+    <div class="skill-bar-wrap">
+      <div class="skill-bar-label"><span>JavaScript</span><span>40%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill fill-js" data-width="40"></div></div>
+    </div>
+    <div class="skill-bar-wrap">
+      <div class="skill-bar-label"><span>PHP</span><span>50%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill fill-php" data-width="50"></div></div>
+    </div>
+  </div>
+ 
+  <!-- PROFIL -->
+  <div class="section-title">
+    <h2>About Me</h2>
+    <p>Kenalan yuk!</p>
+  </div>
+ 
+  <div class="profile-section">
+    <div class="profile-card">
+      <div class="avatar">BAY</div>
+      <div class="profile-info">
+        <h3>Bayu Ananda Putra</h3>
+        <div class="kelas">X-RPL • SMK Multi Karya Medan</div>
+        <div class="profile-meta">
+          <div class="meta-chip"><i class="ti ti-calendar"></i> 20 September 2010</div>
+          <div class="meta-chip"><i class="ti ti-map-pin"></i> Medan</div>
+          <div class="meta-chip"><i class="ti ti-home"></i> Jln Pertahanan Patumbak 2</div>
+          <div class="meta-chip"><i class="ti ti-building"></i> SMK Multi Karya</div>
+          <div class="meta-chip"><i class="ti ti-school"></i> X-RPL</div>
+       
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<h2 id="kontak" class="section-title">Hubungi Saya</h2>
+       <div class="contact-links ms-3">
+            <a href="https://www.tiktok.com/@baysoftspoken_?_r=1&_t=ZS-95nOp82NIAv" target="_blank"><i class="ti ti-brand-tiktok"></i><u>Tiktok</u></a>
+            <a href="https://www.instagram.com/bayywho?igsh=ejhlczc1cncxeWFm" target="_blank"><i class="ti ti-brand-instagram"></i><u>Instagram</u></a>
+            <a href="https://github.com/Bayynwooo" target="_blank"><i class="ti ti-brand-github"></i><u>Github</u></a>
+        </div>
+<!-- FOOTER -->
+<div class="footer">
+  <p>Made with ❤️ by <b>Bayu Ananda Putra</b> — X-RPL · SMK Multi Karya Medan</p>
+</div>
+ 
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h2>🙋 Data Diri Saya</h2>
+    <div class="modal-row"><i class="ti ti-user"></i><span>Bayu Ananda Putra</span></div>
+    <div class="modal-row"><i class="ti ti-school"></i><span>X-RPL</span></div>
+    <div class="modal-row"><i class="ti ti-calendar"></i><span>Medan / 20-09-2010</span></div>
+    <div class="modal-row"><i class="ti ti-map-pin"></i><span>JLN Pertahanan Patumbak 2 Pasar 5</span></div>
+    <div class="modal-row"><i class="ti ti-building"></i><span>SMK Multi Karya Medan</span></div>
+    <div class="modal-row"><i class="ti ti-gender-male"></i><span>Laki Laki</span></div>
+    <div class="modal-row"><i class="ti ti-phone"></i><span>+62 815 3460 0203</span></div>
+  </div>
+</div>
+ 
+<script>
+function openModal() {
+  document.getElementById('modalOverlay').classList.add('show');
+}
+function closeModal() {
+  document.getElementById('modalOverlay').classList.remove('show');
+}
+ 
+// Animasi skill bar
+window.addEventListener('load', function() {
+  setTimeout(() => {
+    document.querySelectorAll('.skill-bar-fill').forEach(b => {
+      b.style.width = b.dataset.width + '%';
+    });
+  }, 400);
+});
+ 
+// Partikel floating
+const dotsContainer = document.getElementById('dots');
+for (let i = 0; i < 18; i++) {
+  const d = document.createElement('div');
+  d.className = 'dot';
+  d.style.left = Math.random() * 100 + '%';
+  d.style.animationDuration = (6 + Math.random() * 10) + 's';
+  d.style.animationDelay = (Math.random() * 8) + 's';
+  d.style.width = d.style.height = (Math.random() * 3 + 1) + 'px';
+  dotsContainer.appendChild(d);
+}
+function scrollToTop(){
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+</script>
+ <button id="topBtn" onclick="scrollToTop()">
+  <i class="ti ti-arrow-up"></i>
+</button>
+
+</body>
+</html>
+ 
